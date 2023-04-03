@@ -21,22 +21,27 @@ Then you can safely proceed with configuring vcpkg:
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 .\bootstrap-vcpkg.bat
+.\vcpkg integrate install
+```
+Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable: 
+
+```powershell
+[System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 ```
 
-## 3. Install dependencies
-* Choose 32 or 64 bit or both. This will take some time so be patient.
-* 32 bit: ```.\vcpkg install asio freeglut nlohmann-json pugixml wxwidgets```
-* 64 bit: ```.\vcpkg install --triplet x64-windows asio freeglut nlohmann-json pugixml wxwidgets```
-* Make libraries available to Visual Studio: ```.\vcpkg integrate install```
-* Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable: ```[System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)```
-
-## 4. Download the source code
+## 3. Download the source code
 
 ```
 cd C:\ 
 git clone --recursive https://github.com/opentibiabr/remeres-map-editor.git
 ```
 
+## 4. Install libraries
+
+* The libs are installed automatically following the next step.
+
+
 ## 5. Build
-* Open ```vcproj\RME.sln``` in Visual Studio.
-* Choose Debug or Release and Win32 or x64 in the toolbar.
+* Open ```vcproj\RME.sln```. This should launch Visual Studio.
+* Choose build configuration from the drop downs (Release and x64).
+* To start compiling **press F7**.
