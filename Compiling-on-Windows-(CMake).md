@@ -15,35 +15,32 @@ To open Powershell navigate to your desired directory e.g. `C:\` and choose `Ope
 
 Then you can safely proceed with configuring vcpkg:
 
-```
+
+```powershell
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 .\bootstrap-vcpkg.bat
-```
-
-## 3. Download the source code
-
-    cd C:\
-    git clone --recursive https://github.com/opentibiabr/remeres-map-editor.git
-
-## 4. Integration of vcpkg into Visual Studio
-
-Execute the following command in _Powershell_ to make libraries available to Visual Studio:
-```
 .\vcpkg integrate install
 ```
 
 Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable:
+
 ```powershell
 [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 ```
 
-## 5. Build
+## 3. Download the source code
+```powershell
+    cd C:\
+    git clone --recursive https://github.com/opentibiabr/remeres-map-editor.git
+```
+
+## 4. Build
 
 1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the remere's map editor main folder.
 
 2. Wait for the Visual Studio to load. It will automatically install the libraries and generate the cmake cache. (Be patient, the first cache may take a few minutes).
 
-3. After the cmake cache is successfully generated, you can compile the otclient by going to the menu **Build** and choose **Build All**.
+3. After the cmake cache is successfully generated, you can compile the server by going to the menu **Build** and choose **Build All**.
 
 ---
