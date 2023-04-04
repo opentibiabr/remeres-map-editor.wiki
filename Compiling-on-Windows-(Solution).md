@@ -34,8 +34,13 @@ cd C:\
 git clone --recursive https://github.com/opentibiabr/remeres-map-editor.git
 ```
 
-## 4. Build
-* Open ```vcproj\RME.sln```. This should launch Visual Studio.
-* Choose build configuration from the drop downs (Release and x64).
-* To start compiling **press F7**.
-* Wait for the cache from vcpkg manifest to be generated and install libraries and the compilation to finish.
+## 4. Install libraries
+
+The libs are installed automatically following the next step.
+
+## 5. Build
+1. Open **```vcproj\RME.sln```**. This should launch Visual Studio.
+
+1. Choose build configuration from the drop downs (Release and x64).
+
+1. To start compiling **press F7**.
