@@ -1,4 +1,4 @@
-# Remeres Map Editor
+# Remere's Map Editor
 
 ## Supported OS
 
@@ -6,7 +6,7 @@
 
 ## 1. Install the required software
 
-The following command will install Git, CMake, a compiler and the libraries used by Remeres Map Editor. 
+The following command will install Git, CMake, a compiler and the libraries used by Remere's Map Editor. 
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
