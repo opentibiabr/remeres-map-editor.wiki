@@ -1,17 +1,19 @@
+# Remeres Map Editor
+
 ## Supported OS
 
 - Ubuntu 20.04
 
 ## 1. Install the required software
 
-The following command will install Git, CMake, a compiler and the libraries used by Remere's Map Editor. 
+The following command will install Git, CMake, a compiler and the libraries used by Remeres Map Editor. 
 
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
 ```
 sudo apt update
 sudo apt dist-upgrade
-sudo apt-get install libasio-dev nlohmann-json3-dev libfmt-dev libxi-dev libgl1-mesa-dev libglu1-mesa-dev mesa-common-dev libxrandr-dev libxxf86vm-dev libglib2.0-dev at-spi2-core libwxgtk3.0-gtk3-dev libarchive-dev freeglut3-dev libxmu-dev libdbus-1-dev libxtst-dev
+sudo apt install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
 ```
 
 Update cmake
@@ -50,7 +52,7 @@ cd ..
 
 ```
 git clone --depth 1 https://github.com/opentibiabr/remeres-map-editor.git
-cd canary
+cd remeres-map-editor
 ```
 
 ## 3. Checkout nightly branch (optional)
@@ -71,7 +73,12 @@ git checkout main
 
 ```
 mkdir build && cd build
-cmake ..
-cmake --build . --config Release
+cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake .. --preset linux-release
+cmake --build linux-release
 ```
+
+> -- Running vcpkg install 
+
+**This step will take a long time on the first run, as it needs to download and install all the dependencies, so be patient!**
+
 ---
