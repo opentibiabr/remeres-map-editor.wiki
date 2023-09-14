@@ -13,7 +13,7 @@ Git will be used to download the source code, and CMake will be used to generate
 ```
 sudo apt update
 sudo apt dist-upgrade
-sudo apt install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
+sudo apt install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache bison linux-headers-$(uname -r)
 ```
 
 Install vcpkg
