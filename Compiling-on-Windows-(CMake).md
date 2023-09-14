@@ -1,4 +1,6 @@
-# Microsoft Visual Studio 2022 with CMake
+# Remere's Map Editor
+
+## Microsoft Visual Studio 2022 with CMake
 
 ## 1. Download/install the required software
 
