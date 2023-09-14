@@ -1,4 +1,6 @@
-# Microsoft Visual Studio 2022 with Solution
+# Remere's Map Editor
+
+## Microsoft Visual Studio 2022 with Solution
 
 ## 1. Download/install the required software
 
